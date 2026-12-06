@@ -148,7 +148,7 @@ export default function Work() {
                 {t("A building cleaning company in Bad Kissingen. Full relaunch.")}
               </p>
               <p className="links">
-                <a href="https://saifis-gebaeudereinigung.netlify.app/" rel="noopener">
+                <a href="https://saifis-gebaeudereinigung.pages.dev/" rel="noopener">
                   {t("Preview")}
                   <svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true">
                     <path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
@@ -169,7 +169,7 @@ export default function Work() {
                 {t("A rehabilitation sports provider. New website with online course booking.")}
               </p>
               <p className="links">
-                <a href="https://rehasport-bad-kissingen.netlify.app/" rel="noopener">
+                <a href="https://rehasport-bad-kissingen.pages.dev/" rel="noopener">
                   {t("Preview")}
                   <svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true">
                     <path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
