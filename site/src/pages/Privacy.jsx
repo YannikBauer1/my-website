@@ -37,7 +37,7 @@ export default function Privacy() {
             {t("Hosting")}
           </h2>
           <p>
-            {t("The site is hosted by Netlify. When you open a page, Netlify processes your IP address and basic request data in server logs to deliver the site and keep it secure (Art. 6 (1) (f) GDPR).")}
+            {t("The site is hosted by Cloudflare (Cloudflare Pages). When you open a page, Cloudflare processes your IP address and basic request data in server logs to deliver the site and keep it secure (Art. 6 (1) (f) GDPR).")}
           </p>
           <h2>
             {t("Fonts")}

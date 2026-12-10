@@ -171,6 +171,10 @@
   "de": "Ein Fitnessstudio in Bad Kissingen. Neue Website, außerdem betreue ich die IT.",
   "pt": "Um ginásio em Bad Kissingen. Novo website, e também trato da informática do ginásio."
  },
+ "Visit website": {
+  "de": "Website ansehen",
+  "pt": "Ver website"
+ },
  "Preview": {
   "de": "Vorschau",
   "pt": "Pré-visualização"
@@ -351,9 +355,9 @@
   "de": "Hosting",
   "pt": "Alojamento"
  },
- "The site is hosted by Netlify. When you open a page, Netlify processes your IP address and basic request data in server logs to deliver the site and keep it secure (Art. 6 (1) (f) GDPR).": {
-  "de": "Die Website wird bei Netlify gehostet. Beim Aufruf einer Seite verarbeitet Netlify deine IP-Adresse und grundlegende Anfragedaten in Server-Logs, um die Website auszuliefern und abzusichern (Art. 6 Abs. 1 lit. f DSGVO).",
-  "pt": "O site está alojado na Netlify. Quando abres uma página, a Netlify trata o teu endereço IP e dados básicos do pedido nos registos do servidor, para entregar o site e mantê-lo seguro (art. 6.º, n.º 1, al. f) do RGPD)."
+ "The site is hosted by Cloudflare (Cloudflare Pages). When you open a page, Cloudflare processes your IP address and basic request data in server logs to deliver the site and keep it secure (Art. 6 (1) (f) GDPR).": {
+  "de": "Die Website wird bei Cloudflare (Cloudflare Pages) gehostet. Beim Aufruf einer Seite verarbeitet Cloudflare deine IP-Adresse und grundlegende Anfragedaten in Server-Logs, um die Website auszuliefern und abzusichern (Art. 6 Abs. 1 lit. f DSGVO).",
+  "pt": "O site está alojado na Cloudflare (Cloudflare Pages). Quando abres uma página, a Cloudflare trata o teu endereço IP e dados básicos do pedido nos registos do servidor, para entregar o site e mantê-lo seguro (art. 6.º, n.º 1, al. f) do RGPD)."
  },
  "Fonts": {
   "de": "Schriften",
